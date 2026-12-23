@@ -1,0 +1,9 @@
+CONSUMER LOAN APPLICATION (SYNTHETIC TEST DATA)
+Applicant: Pat Placeholder
+Customer number: CUST-100003
+Loan type: Home equity
+Amount requested: $50,000
+Term: 66 months
+Employer: Example School District
+Gross annual income: $85,000
+Current monthly debt payments: $1,800

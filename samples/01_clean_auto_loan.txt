@@ -1,0 +1,11 @@
+CONSUMER LOAN APPLICATION (SYNTHETIC TEST DATA)
+Applicant: Alex Example
+Customer number: CUST-100001
+SSN: 900-12-0001
+Checking account: 000000123456
+Loan type: Auto (used vehicle)
+Amount requested: $24,000
+Term: 60 months
+Employer: Example Hospital, registered nurse
+Gross annual income: $90,000
+Current monthly debt payments: $600 (student loan $350, credit cards $250)

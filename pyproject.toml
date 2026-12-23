@@ -1,0 +1,29 @@
+[project]
+name = "loan-approval-agent"
+version = "0.1.0"
+description = "Reference LangGraph agent: loan application review with a human approval before any write (synthetic data only)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "langgraph>=1.0",
+  "langchain>=1.0",
+  "langchain-core>=1.0",
+  "langchain-anthropic>=1.0",
+  "langgraph-checkpoint-sqlite>=3.0",
+  "pydantic>=2.7",
+  "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["langgraph-cli[inmem]>=0.4", "pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loan_approval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

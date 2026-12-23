@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "python_version": "3.12",
+  "dependencies": ["."],
+  "graphs": {
+    "loan_approval": "./src/loan_approval/graph.py:graph"
+  },
+  "env": ".env"
+}
